@@ -21,6 +21,9 @@ def elements(request):
 def main(request):
     return render(request, 'main.html')
 
+def services(request):
+    return render(request, 'services.html')
+
 def single_blog(request):
     return render(request, 'single-blog.html')
 
@@ -30,6 +33,5 @@ def works_details(request):
 
 def works(request):
     return render(request, 'works.html')
-
 
 

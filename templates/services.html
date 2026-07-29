@@ -1,3 +1,4 @@
+{% load static %}
 <!doctype html>
 <html class="no-js" lang="zxx">
   <head>
@@ -46,7 +47,7 @@
               <div class="row align-items-center">
                 <div class="col-xl-3 col-lg-2">
                   <div class="logo">
-                    <a href="index.html">
+                    <a href="{% url 'home' %}">
                       <img src="img/logo.png" alt="" />
                     </a>
                   </div>
@@ -55,27 +56,27 @@
                   <div class="main-menu d-none d-lg-block">
                     <nav>
                       <ul id="navigation">
-                        <li><a href="index.html">home</a></li>
-                        <li><a href="Works.html">Works</a></li>
-                        <li><a href="Services.html">Services</a></li>
+                        <li><a href="{% url 'home' %}">home</a></li>
+                        <li><a href="{% url 'works' %}">Works</a></li>
+                        <li><a href="{% url 'services' %}">Services</a></li>
                         <li>
-                          <a href="#">pages <i class="ti-angle-down"></i></a>
+                          <a href="{% url 'elements' %}">pages <i class="ti-angle-down"></i></a>
                           <ul class="submenu">
                             <li>
-                              <a href="works_details.html">work details</a>
+                              <a href="{% url 'works_details' %}">work details</a>
                             </li>
-                            <li><a href="elements.html">elements</a></li>
+                            <li><a href="{% url 'elements' %}">elements</a></li>
                           </ul>
                         </li>
-                        <li><a href="about.html">about</a></li>
+                        <li><a href="{% url 'about' %}">about</a></li>
                         <li>
-                          <a href="#">blog <i class="ti-angle-down"></i></a>
+                          <a href="{% url 'blog' %}">blog <i class="ti-angle-down"></i></a>
                           <ul class="submenu">
-                            <li><a href="blog.html">blog</a></li>
-                            <li><a href="single-blog.html">single-blog</a></li>
+                            <li><a href="{% url 'blog' %}">blog</a></li>
+                            <li><a href="{% url 'single_blog' %}">single-blog</a></li>
                           </ul>
                         </li>
-                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="{% url 'contact' %}">Contact</a></li>
                       </ul>
                     </nav>
                   </div>
@@ -83,7 +84,7 @@
                 <div class="col-xl-3 col-lg-3 d-none d-lg-block">
                   <div class="Appointment">
                     <div class="book_btn d-none d-lg-block">
-                      <a href="#">Let’s Talk</a>
+                      <a href="{% url 'contact' %}">Let’s Talk</a>
                     </div>
                   </div>
                 </div>
@@ -180,7 +181,7 @@
                   vitae tristique ante. Cras pretium rutrum egestas. Integer
                   ultrices libero sed justo vehicula, eget
                 </p>
-                <a href="works_details.html" class="boxed-btn3-line"
+                <a href="{% url 'works_details' %}" class="boxed-btn3-line"
                   >View Project</a
                 >
               </div>
@@ -203,7 +204,7 @@
                   vitae tristique ante. Cras pretium rutrum egestas. Integer
                   ultrices libero sed justo vehicula, eget
                 </p>
-                <a href="works_details.html" class="boxed-btn3-line"
+                <a href="{% url 'works_details' %}" class="boxed-btn3-line"
                   >View Project</a
                 >
               </div>
@@ -317,7 +318,7 @@
           <div class="row">
             <div class="col-lg-8">
               <div class="lets_talk">
-                <h3>Do you have any Project? <a href="#">Let’s Talk</a></h3>
+                <h3>Do you have any Project? <a href="{% url 'contact' %}">Let’s Talk</a></h3>
                 <p>
                   Sed eleifend sed nibh nec fringilla. Donec eu cursus sem,
                   vitae tristique ante. Cras pretium rutrum egestas. Integer
