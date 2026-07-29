@@ -32,8 +32,8 @@ ALLOWED_HOSTS = [
     "127.0.0.1",
 ]
 CSRF_TRUSTED_ORIGINS = [
-  "newport-k2vy.onrender.com",
- ]
+    "https://newport-k2vy.onrender.com",
+]
 
 
 # Application definition
